@@ -1,0 +1,11 @@
+{
+  "name": "yes-edu-lite",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "add-school": "node src/add-school.mjs",
+    "test": "node --test"
+  }
+}
